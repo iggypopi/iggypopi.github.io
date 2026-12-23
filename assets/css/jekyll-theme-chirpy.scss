@@ -396,5 +396,6 @@ a.cve-badge:hover { background: rgba(0, 255, 102, .12); color: var(--iggyp0pi-ac
 .tool-card .tool-install { margin: 0; font-family: 'JetBrains Mono', monospace; font-size: .8rem; color: var(--text-muted-color); overflow-wrap: anywhere; }
 .tool-card .tool-install .ps1 { color: var(--iggyp0pi-accent); }
 .tool-card .tool-install code { padding: 0; background: transparent; color: var(--text-color); font-size: inherit; }
+.tool-card .tool-next { margin: 0 0 .7rem; font-size: .88rem; line-height: 1.55; color: var(--text-muted-color); }
 .tool-card .tool-posts { margin: .7rem 0 0; font-size: .9rem; color: var(--text-muted-color); }
 @media (prefers-reduced-motion: reduce) { .tool-card .tchip { transition: none; } }

@@ -13,6 +13,7 @@
     {%- if t.lang %}<span class="tchip static">{{ t.lang }}</span>{% endif -%}
     {%- if t.license %}<span class="tchip static">{{ t.license }}</span>{% endif -%}
   </div>{% endif %}
+  {%- if t.next %}<p class="tool-next">{{ t.next }}</p>{% endif %}
   {%- if t.install %}<p class="tool-install"><span class="ps1">$ </span><code>{{ t.install }}</code></p>{% endif %}
   {%- assign related = site.tags[t.tag] -%}
   {%- if related and related.size > 0 %}<p class="tool-posts">Posts about {{ t.name }}: {% for p in related %}<a href="{{ p.url | relative_url }}">{{ p.title }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</p>{% endif %}

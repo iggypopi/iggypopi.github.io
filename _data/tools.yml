@@ -11,25 +11,34 @@
   install: pip install git+https://github.com/iggypopi/ActChain.git
   tagline: >-
     Scans the actions your GitHub Actions use, and the actions those use,
-    all the way down. Then locks down what's clean.
+    all the way down. Then locks down what's clean. One command, no config.
   points:
-    - label: Maps the full chain.
+    - label: Follows the chain.
       text: >-
-        Every action your workflows use, and every action those use,
-        recursively. Then zizmor and opengrep on each link, down the whole tree.
-    - label: AI on top, opt in.
+        Your workflows, the actions they call, and the actions those call.
+    - label: Flags the known-bad.
       text: >-
-        One agent triages the findings, another reads the action code itself,
-        hunting for exfiltration, obfuscated payloads and typosquats.
-    - label: Malicious? You'll know.
+        Action versions known to be compromised or vulnerable, commits that
+        exist only in a fork, and renamed or archived repos.
+    - label: 15 built-in rules for what attackers actually do in CI.
       text: >-
-        Red alert in the terminal, first page of every report, exit code 2
-        for CI.
-    - label: Clean? It locks it down.
+        Scraping secrets from runner memory (the tj-actions trick), reverse
+        shells, base64-hidden payloads, scripts piped from the internet into a
+        shell, and grabbing your environment, SSH keys or cloud credentials.
+    - label: Optional AI review, with your own Anthropic key.
       text: >-
-        Opens a PR pinning every action to the exact commit SHA it just
-        scanned, not whatever the tag points to tomorrow. The gate fails
-        closed on any coverage gap, and AI can only make it stricter, never
-        greener.
-    - label: Reports for everyone.
-      text: Terminal, JSON, HTML, PDF.
+        One agent triages the findings, another reads each action's code
+        looking for malicious behavior.
+    - label: One report.
+      text: Every scanner and check merged into a single consolidated report.
+    - label: Pins what it scanned.
+      text: >-
+        Opens a pull request that pins each action to the exact commit it
+        scanned.
+    - label: Refuses when in doubt.
+      text: >-
+        No pull request if anything looks wrong or couldn't be checked.
+  next: >-
+    Early release. Coming next: more detection rules, deeper malicious-code
+    analysis, interactive prompts, and a standalone GitHub Action you can drop
+    into any pipeline.
